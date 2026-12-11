@@ -120,18 +120,18 @@ input:focus,select:focus{outline:0;border-color:var(--fuc);box-shadow:0 0 0 3px 
 .vacio{padding:30px 0;font-size:1.15rem}
 
 /* los dueños, sobre su ladrillo naranja */
-.rincon{background:var(--naranja);padding:clamp(56px,8vw,110px) 0 0;overflow:hidden}
+.rincon{background:var(--naranja);padding:clamp(56px,8vw,110px) 0 clamp(48px,7vw,96px);overflow:hidden}
 .rincon-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
 .duenos{padding:12px 12px 12px;background:#fff;rotate:-2.5deg}
 .duenos img{width:100%}
 .rincon-texto h2{margin-bottom:22px}
 .rincon-texto p{font-size:1.25rem;max-width:38ch}
 .lover a{display:inline-block;padding:6px 0;font-family:var(--marca);font-size:2.2rem;line-height:1;text-decoration-color:var(--fuc);text-decoration-thickness:4px;text-underline-offset:6px}
-.reels{display:flex;justify-content:center;gap:18px;margin-top:clamp(44px,6vw,76px);padding:0 20px}
-.reels a{flex:0 1 230px;margin-bottom:-60px;transition:transform .4s var(--elas)}
-.reels a:nth-child(even){margin-top:26px;margin-bottom:-86px}
+.reels{display:flex;align-items:flex-start;justify-content:center;gap:18px;margin-top:clamp(44px,6vw,76px);padding:0 20px}
+.reels a{flex:0 1 230px;transition:transform .4s var(--elas)}
+.reels a:nth-child(even){margin-top:26px}
 @media (hover:hover){.reels a:hover{transform:translateY(-14px) rotate(-1deg)}}
-.reels img{width:100%;border-radius:8px 8px 0 0}
+.reels img{width:100%;border-radius:10px;display:block}
 
 /* reserva */
 .reserva{background:var(--rojo);color:#fff;padding-bottom:clamp(56px,8vw,110px)}
@@ -261,7 +261,7 @@ dialog::backdrop{background:#1c0f0ccc}
  .estrella>div{padding:20px}
  .rincon-grid,.reserva-grid,.llegar{grid-template-columns:1fr}
  .rincon-texto p{font-size:1.15rem}
- .reels{justify-content:flex-start;overflow-x:auto;scrollbar-width:none;gap:12px;overflow-y:hidden}
+ .reels{justify-content:flex-start;overflow-x:auto;scrollbar-width:none;gap:12px;overflow-y:hidden;margin-top:28px;padding:0 20px}
  .reels a{flex:0 0 42vw}
  .fachada{max-height:none;aspect-ratio:1/1;height:auto}
  .llegar-texto{padding-inline:20px}
