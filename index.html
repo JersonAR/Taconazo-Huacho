@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Taconazo · Comida mexicana en Huacho | Carta, delivery y reservas</title>
+<meta name="description" content="Tacos, burritos, quesadillas y rondas mexicanas en Calle Colón 264, Huacho. Mira la carta con precios, pide por WhatsApp o reserva tu mesa.">
+<meta name="theme-color" content="#075c5a">
+<meta name="format-detection" content="telephone=no,address=no,date=no">
+<link rel="canonical" href="https://taconazohuacho.roxanjer.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PE">
+<meta property="og:title" content="El Taconazo · El rincón familiar con sabor mexicano">
+<meta property="og:description" content="Mira la carta, pide por WhatsApp o reserva tu mesa. Calle Colón 264, Huacho.">
+<meta property="og:image" content="https://taconazohuacho.roxanjer.com/img/og.jpg">
+<meta property="og:url" content="https://taconazohuacho.roxanjer.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="preload" as="image" href="img/mesa.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Bowlby+One&family=Caveat+Brush&display=swap">
+<link rel="stylesheet" href="css/taconazo.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"El Taconazo","servesCuisine":"Mexicana","address":{"@type":"PostalAddress","streetAddress":"Calle Colón 264","addressLocality":"Huacho","addressRegion":"Lima","addressCountry":"PE"},"geo":{"@type":"GeoCoordinates","latitude":-11.1082525,"longitude":-77.6110099},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Thursday","Friday","Saturday","Sunday"],"opens":"17:00","closes":"23:00"},"sameAs":["https://www.facebook.com/eltaconazohuacho1","https://www.instagram.com/eltaconazohuacho/","https://www.tiktok.com/@eltaconazohuacho"]}</script>
+</head>
+<body>
+<a class="saltar" href="#carta">Saltar a la carta</a>
+
+<header class="barra" data-barra>
+  <a class="barra-logo" href="#inicio" aria-label="El Taconazo, inicio"><img src="img/logo.webp" width="560" height="417" alt="El Taconazo"></a>
+  <nav aria-label="Secciones">
+    <a href="#carta">Carta</a><a href="#reserva">Reservar</a><a href="#rincon">El Rincón</a><a href="#llegar">Cómo llegar</a>
+  </nav>
+  <button class="barra-pedido" type="button" data-abrir-pedido>Mi pedido <span class="conteo" data-conteo>0</span></button>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="papel" data-papel aria-hidden="true"></div>
+  <div class="hero-texto">
+    <p class="estado" data-estado></p>
+    <h1>Vive tus noches con <em>sabor mexicano</em></h1>
+    <p class="hero-sub">Tacos, burritos, quesadillas y rondas a media cuadra de la Plaza de Armas de Huacho.</p>
+    <p class="hero-botones"><a class="boton" href="#carta">Ver la carta</a><a class="boton boton-linea" href="#reserva">Reservar mesa</a></p>
+  </div>
+  <figure class="mesa" data-mesa>
+    <img src="img/mesa.webp" alt="Ronda Mexicana servida en la mesa: frejoles, carne, pico de gallo y guacamole, con tortillas, tacos y una jarra de jamaica" width="1080" height="940" fetchpriority="high">
+    <button class="cordon" type="button" data-cordon aria-pressed="false"><i></i><b></b><span data-cordon-txt>Prende la luz</span></button>
+    <button class="etiqueta" type="button" data-mas="1241777"><span>Ronda Mexicana</span><b>S/ 52.50</b><u>Agregar</u></button>
+  </figure>
+</section>
+
+<section class="carta" id="carta" aria-labelledby="t-carta">
+  <div class="ancho">
+    <div class="carta-cabeza">
+      <h2 id="t-carta">¿Qué se te antoja?</h2>
+      <label class="buscar"><span class="oculto">Buscar en la carta</span><input type="search" placeholder="Busca: pastor, birria, elote…" data-buscar autocomplete="off"></label>
+    </div>
+    <div class="carta-grid">
+      <div class="indice">
+        <button class="indice-abre" type="button" data-indice aria-expanded="false"><span data-cat-actual></span><small>Ver toda la carta</small></button>
+        <div class="cats" data-cats role="group" aria-label="Categorías de la carta"></div>
+      </div>
+      <div>
+        <p class="oculto" data-hay role="status"></p>
+        <div data-lista></div>
+        <p class="nota-carta">Precios de referencia. El total y el costo del delivery te los confirmamos por WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rincon" id="rincon" aria-labelledby="t-rincon">
+  <div class="ancho rincon-grid">
+    <figure class="duenos"><img src="img/duenos.webp" alt="Los dueños de El Taconazo asomados a la ventana de un auto con una canasta de nachos" width="720" height="672" loading="lazy"></figure>
+    <div class="rincon-texto">
+      <h2 id="t-rincon">Sí, somos los de los videos</h2>
+      <p>El Taconazo es nuestro rincón familiar desde 2010. Hay papel picado en el techo, calaveras en la pared y espacio para todos tus cuates.</p>
+      <p>Si vienes por un taco, ven con hambre. Si vienes por una ronda, ven con gente.</p>
+      <p class="lover"><a href="https://www.instagram.com/eltaconazohuacho/" target="_blank" rel="noopener">#TaconazoLover</a></p>
+    </div>
+  </div>
+  <div class="reels"><a href="https://www.instagram.com/p/DXpO0ncDsrA/" target="_blank" rel="noopener"><img src="img/r-DXpO0ncDsrA.webp" alt="Video de Instagram: ¡Ayúdennos!" width="360" height="640" loading="lazy"></a><a href="https://www.instagram.com/p/DggC5V1yczk/" target="_blank" rel="noopener"><img src="img/r-DggC5V1yczk.webp" alt="Video de Instagram: Tacos clásicos" width="360" height="640" loading="lazy"></a><a href="https://www.instagram.com/p/Dgx1AFESVVG/" target="_blank" rel="noopener"><img src="img/r-Dgx1AFESVVG.webp" alt="Video de Instagram: Nuevas rondas mexicanas" width="360" height="640" loading="lazy"></a><a href="https://www.instagram.com/p/DgN31W7SqC2/" target="_blank" rel="noopener"><img src="img/r-DgN31W7SqC2.webp" alt="Video de Instagram: Pide tus tacos por delivery" width="360" height="640" loading="lazy"></a></div>
+</section>
+
+<section class="reserva" id="reserva" aria-labelledby="t-reserva">
+  <div class="techo"><img src="img/techo.webp" alt="Techo de El Taconazo con papel picado, faroles, sombreros y luces de colores" width="1600" height="620" loading="lazy"></div>
+  <div class="ancho reserva-grid">
+    <div>
+      <h2 id="t-reserva">Trae a tus cuates</h2>
+      <p>Aparta tu mesa y te confirmamos por WhatsApp.</p>
+      <p>Abrimos de 5 a 11 p. m. Los miércoles descansamos.</p>
+    </div>
+    <form data-reserva novalidate>
+      <fieldset class="dias"><legend>¿Qué día?</legend><div data-dias></div></fieldset>
+      <label data-otra hidden>Elige la fecha<input name="fecha" type="date" required disabled></label>
+      <div class="dos">
+        <label>Hora<select name="hora" required></select></label>
+        <fieldset class="personas"><legend>¿Cuántos?</legend><div><button type="button" data-p="-1" aria-label="Una persona menos">−</button><output data-personas>2</output><button type="button" data-p="1" aria-label="Una persona más">+</button></div></fieldset>
+      </div>
+      <label>Tu nombre<input name="nombre" autocomplete="name" required></label>
+      <label>¿Algo que debamos saber? <small>Opcional</small><input name="nota" placeholder="Es un cumpleaños, venimos con bebé…"></label>
+      <p class="error" data-error role="alert"></p>
+      <button class="boton boton-amar" type="submit">Pedir mesa por WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="llegar" id="llegar" aria-labelledby="t-llegar">
+  <img class="fachada" src="img/fachada.webp" alt="Frente de El Taconazo de noche, con sus ventanas iluminadas y el techo de tejas" width="1100" height="1376" loading="lazy">
+  <div class="llegar-texto">
+    <h2 id="t-llegar">Calle Colón 264</h2>
+    <p class="dir">Huacho, a media cuadra de la Plaza de Armas</p>
+    <p class="horario"><b>5 a 11 p. m.</b><span>De jueves a martes. Miércoles, cerrado.</span></p>
+    <div class="mapa"><iframe tabindex="-1" title="Mapa de El Taconazo en Calle Colón 264, Huacho" src="https://maps.google.com/maps?q=-11.1082525,-77.6110099&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><span class="pin" aria-hidden="true">El Taconazo</span></div>
+    <a class="boton" href="https://maps.app.goo.gl/ptC9M7nHkEJhzmmv7" target="_blank" rel="noopener">Abrir en Google Maps</a>
+  </div>
+</section>
+</main>
+
+<footer class="calle">
+  <div class="papel" data-papel aria-hidden="true"></div>
+  <div class="ancho">
+    <img src="img/logo.webp" width="560" height="417" alt="El Taconazo" loading="lazy">
+    <p class="lema">El rincón familiar con sabor mexicano</p>
+    <p class="redes"><a href="https://www.instagram.com/eltaconazohuacho/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/eltaconazohuacho1" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@eltaconazohuacho" target="_blank" rel="noopener">TikTok</a></p>
+    <p class="credito" data-vendedor hidden>Web hecha por Jerson. <a data-dueno href="#" target="_blank" rel="noopener">¿Eres el dueño? Esta web puede ser tuya</a></p>
+  </div>
+</footer>
+
+<button class="flota" type="button" data-abrir-pedido data-flota hidden><span class="conteo" data-conteo>0</span> Ver mi pedido <b data-total></b></button>
+<p class="aviso" data-aviso role="status"></p>
+
+<dialog class="ficha" data-ficha aria-label="Elige cómo lo quieres"></dialog>
+
+<dialog class="pedido" data-pedido aria-labelledby="t-pedido">
+  <button class="cerrar" type="button" data-cerrar aria-label="Cerrar">×</button>
+  <h2 id="t-pedido">Tu pedido</h2>
+  <div data-lineas></div>
+  <form data-form novalidate>
+    <fieldset class="modo"><legend>¿Cómo lo quieres?</legend>
+      <label><input type="radio" name="modo" value="Delivery" checked><span>Delivery</span></label>
+      <label><input type="radio" name="modo" value="Recojo en el local"><span>Lo recojo</span></label>
+    </fieldset>
+    <label>Tu nombre<input name="nombre" autocomplete="name" required></label>
+    <label data-dir>Dirección y referencia<input name="dir" autocomplete="street-address" required></label>
+    <label>Nota <small>Opcional</small><input name="nota" placeholder="Sin cebolla, pago con Yape…"></label>
+    <p class="error" data-error role="alert"></p>
+    <p class="total">Total <b data-total></b></p>
+    <p class="mini" data-mini></p>
+    <button class="boton" type="submit">Enviar pedido por WhatsApp</button>
+    <button class="vaciar" type="button" data-vaciar>Vaciar pedido</button>
+  </form>
+</dialog>
+<noscript><p style="padding:2rem;background:#fff;color:#000">Para ver la carta y pedir, activa JavaScript.</p></noscript>
+<script src="js/config.js"></script><script src="js/carta.js"></script><script src="js/taconazo.js"></script>
+</body>
+</html>
